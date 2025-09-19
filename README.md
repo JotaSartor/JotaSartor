@@ -1,16 +1,24 @@
-## Hi there 👋
+# João Sartor
 
-<!--
-**JotaSartor/JotaSartor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de TADS (4º período) — UNIPAR, Francisco Beltrão  
+💼 Analista de Suporte — Parseint Desenvolvimento de Sistemas  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tecnologias & Aprendizado
+
+- **Linguagens:** Python · JavaScript  
+- **Banco de dados / Consultas:** · SQL  
+- **Atualmente estudando:** · Python mais a fundo (projetos, automações, boas práticas.)  
+
+---
+
+## 📊 Estatísticas
+
+[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=joaosartor)](https://github.com/joaosartor)  
+
+---
+
+## 📫 Contato
+
+- E-mail: sartorjoao05@gmail.com 
