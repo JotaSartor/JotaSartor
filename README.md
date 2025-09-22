@@ -8,7 +8,7 @@
 ## 🛠 Tecnologias & Aprendizado
 
 - **Linguagens:** Python · Java · JavaScript  
-- **Banco de dados / Consultas:** · SQL · PostgreSQL · Pgadmin  
+- **Banco de dados / Consultas:** · SQL · PostgreSQL · pgAdmin  
 - **Atualmente estudando:** · Python mais a fundo (projetos, automações, boas práticas.)  
 
 ---
