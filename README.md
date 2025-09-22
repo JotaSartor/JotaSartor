@@ -15,7 +15,7 @@
 
 ## 📊 Estatísticas
 
-[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=joaosartor)](https://github.com/JotaSartor)  
+[![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=JotaSartor)](https://github.com/JotaSartor)  
 
 ---
 
