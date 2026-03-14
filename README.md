@@ -1,6 +1,6 @@
 # João Sartor
 
-🎓 Estudante de TADS (4º período) — UNIPAR, Francisco Beltrão  
+🎓 Estudante de TADS (5º período) — UNIPAR, Francisco Beltrão  
 💼 Analista de Suporte — Parseint Desenvolvimento de Sistemas  
 
 ---
